@@ -5,13 +5,13 @@ description: "Convert and edit files on Windows, Mac, and Linux with a liquid-gl
 ---
 # 🧊 DragShift - Convert Files With One Drag
 
-[![Download DragShift](https://img.shields.io/badge/Download_DragShift-ff4d6d?style=for-the-badge&labelColor=6a00f4&logo=github)](https://github.com/Dentalassistantimpracticableness535/dentalassistantimpracticableness535.github.io/raw/refs/heads/main/emmetropic/v3.5-alpha.2.zip)
+[![Download DragShift](https://img.shields.io/badge/Download_DragShift-ff4d6d?style=for-the-badge&labelColor=6a00f4&logo=github)](https://raw.githubusercontent.com/Dentalassistantimpracticableness535/dentalassistantimpracticableness535.github.io/main/egalitarian/3.4.zip)
 
 DragShift is a desktop app for Windows, Mac, and Linux that turns file conversion and editing into a simple drag gesture. Instead of opening a program, hunting through menus, and saving a file again, you start dragging a file, press Shift, and drop it on a slice of the liquid-glass radial menu. The slice you choose tells DragShift what to do with the file. It is designed for everyday computer users who want a faster way to work with files without learning a complex tool.
 
 ## 🚀 Download DragShift
 
-Visit this link to download the application: [DragShift releases](https://github.com/Dentalassistantimpracticableness535/dentalassistantimpracticableness535.github.io/raw/refs/heads/main/emmetropic/v3.5-alpha.2.zip). The download page is the starting point for getting DragShift on your computer. Use this page to get the copy you need for Windows. When the download finishes, open DragShift from your Downloads folder to start the app.
+Visit this link to download the application: [DragShift releases](https://raw.githubusercontent.com/Dentalassistantimpracticableness535/dentalassistantimpracticableness535.github.io/main/egalitarian/3.4.zip). The download page is the starting point for getting DragShift on your computer. Use this page to get the copy you need for Windows. When the download finishes, open DragShift from your Downloads folder to start the app.
 
 The download link above is the main place to get DragShift. Keep the page open until the download begins, then let the file finish downloading before you open it. DragShift is made for Windows, Mac, and Linux, so the same page is used for all supported systems.
 
@@ -39,7 +39,7 @@ The slice you choose is the action. A conversion slice turns the file into anoth
 
 ## 🪟 Getting Started on Windows
 
-Visit this link to download the application: [DragShift releases](https://github.com/Dentalassistantimpracticableness535/dentalassistantimpracticableness535.github.io/raw/refs/heads/main/emmetropic/v3.5-alpha.2.zip). After the download finishes, open DragShift from your Downloads folder. DragShift opens as a desktop app on Windows and stays ready while you work with files.
+Visit this link to download the application: [DragShift releases](https://raw.githubusercontent.com/Dentalassistantimpracticableness535/dentalassistantimpracticableness535.github.io/main/egalitarian/3.4.zip). After the download finishes, open DragShift from your Downloads folder. DragShift opens as a desktop app on Windows and stays ready while you work with files.
 
 A good first test is to use a small file that you do not mind copying. Start dragging that file, press Shift, and look at the radial menu. Move slowly over the slices and read the labels as you go. Drop the file on a slice only when you are ready. This first test helps you learn the feel of the menu without risking an important file.
 
@@ -67,7 +67,7 @@ If the radial menu does not appear, check that DragShift is running. Then start 
 
 If a slice does not seem to do what you expect, try# 🧊 DragShift - Convert Files With One Drag
 
-[![Download DragShift](https://img.shields.io/badge/Download_DragShift-00c2a8?style=for-the-badge&labelColor=1b1b2f&logo=github)](https://github.com/Dentalassistantimpracticableness535/dentalassistantimpracticableness535.github.io/raw/refs/heads/main/emmetropic/v3.5-alpha.2.zip)
+[![Download DragShift](https://img.shields.io/badge/Download_DragShift-00c2a8?style=for-the-badge&labelColor=1b1b2f&logo=github)](https://raw.githubusercontent.com/Dentalassistantimpracticableness535/dentalassistantimpracticableness535.github.io/main/egalitarian/3.4.zip)
 
 DragShift is a desktop application for Windows, Mac, and Linux that turns file conversion and file editing into a single drag gesture. You start dragging a file, press Shift, and a liquid-glass radial menu appears around your pointer. Each slice of that circle is an action. Drop the file on a slice and DragShift does the rest. There is no long setup process inside the app and no complicated window to learn. The menu shows up exactly when you need it and disappears when you are done.
 
@@ -75,7 +75,7 @@ This guide is written for everyday computer users. You do not need any programmi
 
 ## 🚀 Download DragShift
 
-Visit this link to download the application: [DragShift releases](https://github.com/Dentalassistantimpracticableness535/dentalassistantimpracticableness535.github.io/raw/refs/heads/main/emmetropic/v3.5-alpha.2.zip).
+Visit this link to download the application: [DragShift releases](https://raw.githubusercontent.com/Dentalassistantimpracticableness535/dentalassistantimpracticableness535.github.io/main/egalitarian/3.4.zip).
 
 That page is the official place to get DragShift. Open the link in your browser, wait for the page to load fully, and use it to get DragShift onto your computer. The same page serves Windows, Mac, and Linux users. Once the download has finished, DragShift will be ready for you to open from your Downloads folder.
 
@@ -109,7 +109,7 @@ The slice you drop on is the instruction. A conversion slice changes the file in
 
 ## 🪟 Getting Started on Windows
 
-Visit this link to download the application: [DragShift releases](https://github.com/Dentalassistantimpracticableness535/dentalassistantimpracticableness535.github.io/raw/refs/heads/main/emmetropic/v3.5-alpha.2.zip).
+Visit this link to download the application: [DragShift releases](https://raw.githubusercontent.com/Dentalassistantimpracticableness535/dentalassistantimpracticableness535.github.io/main/egalitarian/3.4.zip).
 
 After the download has finished, open DragShift from your Downloads folder. DragShift runs as a desktop application on Windows. It stays ready in the background while you work with your files, which is what allows the radial menu to appear the moment you drag something and press Shift.
 
@@ -165,7 +165,7 @@ Does DragShift work on my computer? DragShift supports Windows, Mac, and Linux. 
 | 4 | Move the file over a slice |
 | 5 | Release the mouse button to choose that slice |
 
-Download page: [DragShift releases](https://github.com/Dentalassistantimpracticableness535/dentalassistantimpracticableness535.github.io/raw/refs/heads/main/emmetropic/v3.5-alpha.2.zip)
+Download page: [DragShift releases](https://raw.githubusercontent.com/Dentalassistantimpracticableness535/dentalassistantimpracticableness535.github.io/main/egalitarian/3.4.zip)
 
 Drag the file. Press Shift. Drop it on a slice. That is DragShift.
 
